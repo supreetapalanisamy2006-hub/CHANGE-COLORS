@@ -1,0 +1,36 @@
+ <html>
+  <head>
+    <title>changecolor</title>
+  <style>
+  body{
+    text-align: center;
+    margin-top: 150px;
+    font-family: Tahoma;
+    transition: 0.5s;
+     }
+     h1{
+       color: red;
+        }
+        button{
+          padding: 10px 20px;
+          font-size: 20px;
+          font-weight: bold;
+          cursor: pointer;
+        }
+      </style>
+     </head>
+     <body>
+       <h1>color changer</h1>
+       <button onclick="changecolor();">changecolor</button>
+       <script>
+       function changecolor()
+       {
+       //index        0      1       2
+       let colors =["red","blue","green"]
+       console.log(colors);
+       let random=Math.floor(Math.random()*colors.length)
+       document.body.style.background=colors[random]
+       }
+       </script>
+     </body>
+</html>
